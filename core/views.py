@@ -13,7 +13,7 @@ def register_view(request):
             user = form.save()
             login(request, user)
             messages.success(request, 'Registration successful')
-            return redirect('profile')
+            return redirect('login')
         else:
             messages.error(request, 'Registration failed. Invalid information.')
     else:
